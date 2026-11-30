@@ -27,9 +27,10 @@ Guidance, General Supervisor of the Complex:
 Source: <https://qurancomplex.gov.sa>.
 
 In practice that is free for personal, commercial, governmental, digital, media,
-web and software use, worldwide. The one reserved right is physical: the
-print-for-commercial-sale muṣḥaf trade, which belongs to the Complex. Nothing in
-this repository touches it.
+web and software use, worldwide. The one restriction is physical and
+applies in Saudi Arabia: printing muṣḥafs inside the Kingdom anywhere other than
+the Complex, and importing them into the Kingdom for commercial sale, are
+prohibited. Nothing in this repository touches it.
 
 Attribution is not a condition, but it is right: the site credits the Complex on
 every page, and so should anything built on this API.
