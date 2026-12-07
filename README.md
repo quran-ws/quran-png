@@ -4,8 +4,6 @@
 
 **Print-quality images of the real KFGQPC muṣḥaf — pick a surah and an ayah range, get a transparent PNG, SVG or PDF.**
 
-<a href="https://quran.ws/tools/quran-png"><img alt="See it work" src="https://img.shields.io/badge/See_it_work-15705D?style=for-the-badge&labelColor=102F29"></a>
-<a href="https://quran.ws/docs/reference/quran-png"><img alt="Documentation" src="https://img.shields.io/badge/Documentation-102F29?style=for-the-badge&labelColor=102F29"></a>
 <a href="https://png.quran.ws"><img alt="Make an image" src="https://img.shields.io/badge/Make_an_image-D6AD64?style=for-the-badge&labelColor=102F29"></a>
 
 </div>
@@ -21,17 +19,6 @@
 ```sh
 curl -O 'https://png.quran.ws/api/v1/image/1/1-7.png'
 ```
-
-## Where the documentation is
-
-Everything about using it lives on the site. This repository is the source.
-
-| | |
-|---|---|
-| **Overview and demo** | [quran.ws/tools/quran-png](https://quran.ws/tools/quran-png) |
-| **Reference** | [quran.ws/docs/reference/quran-png](https://quran.ws/docs/reference/quran-png) |
-| **Make an image** | [png.quran.ws](https://png.quran.ws) |
-| **Licensing in full** | [quran.ws/docs/reference/licensing](https://quran.ws/docs/reference/licensing) |
 
 ## What is in here
 
