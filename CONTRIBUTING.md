@@ -1,7 +1,7 @@
 # Contributing to Quran PNG
 
-How to run and change this repository. Everything about *using* the service is on
-<https://quran.ws/docs/reference/quran-png>.
+How to run and change this repository. The service itself is on
+<https://png.quran.ws>, and its API page is <https://png.quran.ws/api/>.
 
 ## Running it locally
 
