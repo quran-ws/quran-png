@@ -34,7 +34,7 @@ const HEAD = ({ title, description, canonical }) => `<!doctype html>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'G-TP57T88PFY');
+  gtag('config', 'G-TP57T88PFY', { allow_google_signals: false, allow_ad_personalization_signals: false });
 </script>
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
