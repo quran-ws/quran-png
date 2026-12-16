@@ -97,17 +97,20 @@ jobs:
           IMAGE: ${{ steps.meta.outputs.image }}
         run: |
           set -euo pipefail
-          cid="$(docker run -d -p 18787:8787 "$IMAGE")"
+          # Let Docker pick a free host port: a fixed one collides with other
+          # containers on the shared runner (18787 is taken by a staging API).
+          cid="$(docker run -d -p 127.0.0.1::8787 "$IMAGE")"
           trap 'docker logs "$cid" || true; docker rm -f "$cid" >/dev/null 2>&1 || true' EXIT
+          base="http://$(docker port "$cid" 8787/tcp | head -1)"
 
           for i in $(seq 1 30); do
-            if curl -fsS http://localhost:18787/healthz >/dev/null 2>&1; then break; fi
+            if curl -fsS $base/healthz >/dev/null 2>&1; then break; fi
             [ "$i" = 30 ] && { echo "never became healthy"; exit 1; }
             sleep 2
           done
 
-          curl -fsS http://localhost:18787/api/v1/surahs   >/dev/null
-          curl -fsS "http://localhost:18787/api/v1/image/2/255.png?width=800" -o /tmp/smoke.png
+          curl -fsS $base/api/v1/surahs   >/dev/null
+          curl -fsS "$base/api/v1/image/2/255.png?width=800" -o /tmp/smoke.png
           # a real render, not an error page
           size=$(stat -c%s /tmp/smoke.png)
           [ "$size" -gt 20000 ] || { echo "render too small: $size bytes"; exit 1; }
