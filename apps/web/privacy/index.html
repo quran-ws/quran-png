@@ -3,8 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TP57T88PFY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-TP57T88PFY', { allow_google_signals: false, allow_ad_personalization_signals: false });
+</script>
 <title>Privacy | png.quran.ws</title>
-<meta name="description" content="What png.quran.ws and the Quran Mushaf Canva app collect: no accounts, no cookies, no analytics, and no record of the ayahs you render.">
+<meta name="description" content="What png.quran.ws and the Quran Mushaf Canva app collect: no accounts, no record of the ayahs you render, and Google Analytics on the website only.">
 <link rel="canonical" href="https://png.quran.ws/privacy/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,15 +41,32 @@
     </h1>
 
     <p style="margin-top:24px">
-      Almost nothing, and none of it identifies you. There are no accounts, no sign-up, no API key
-      and no cookies. This page describes both the website and the <strong style="font-weight:500">Quran
-      Mushaf</strong> Canva app, which share one service.
+      Very little. There are no accounts, no sign-up and no API key. The website uses Google Analytics
+      to count visits; the Canva app and the image API do not. This page describes both the website and
+      the <strong style="font-weight:500">Quran Mushaf</strong> Canva app, which share one service.
     </p>
 
-    <h2 class="display" style="margin-top:48px">No analytics, no cookies</h2>
+    <h2 class="display" style="margin-top:48px">Analytics and cookies on the website</h2>
     <p>
-      The site loads no analytics, no advertising and no tracking scripts of any kind. It sets no
-      cookies and writes nothing to your browser's storage. Nothing here follows you to another site.
+      The pages of this website load Google Analytics 4. We use it to measure how the site is used in
+      aggregate: which pages are viewed, your approximate location (country and city, derived from your
+      network address), and your type of device and browser. We use these figures to decide what to
+      improve. We do not use them to identify you.
+    </p>
+    <p>
+      Google Analytics sets two first-party cookies on this site, <code>_ga</code> and
+      <code>_ga_&lt;id&gt;</code>, which tell one visit from another. They last up to two years. Google
+      processes this data under <a href="https://policies.google.com/privacy">its own terms and privacy
+      policy</a>.
+    </p>
+    <p>
+      Google signals and ad personalisation are turned off, and so is data sharing with Google. The site
+      shows no advertising, and nothing here is used to follow you to another site.
+    </p>
+    <p>
+      To opt out, install the
+      <a href="https://tools.google.com/dlpage/gaoptout">Google Analytics opt-out browser add-on</a>, or
+      block cookies for this site in your browser. The generator works the same either way.
     </p>
 
     <h2 class="display" style="margin-top:48px">What the server sees</h2>
@@ -58,7 +83,8 @@
 
     <h2 class="display" style="margin-top:48px">The Canva app</h2>
     <p>
-      The Canva app runs entirely in the panel Canva gives it. The only permission it asks for is the one
+      The Canva app runs entirely in the panel Canva gives it. It does not use Google Analytics and sets
+      no cookies. The only permission it asks for is the one
       that lets it add the finished image to your own Canva media library. It cannot read your designs,
       and it sends us nothing about you or your account. It requests the list of surahs and
       an image address from this service, then hands that public address to Canva, which fetches the
@@ -67,20 +93,23 @@
 
     <h2 class="display" style="margin-top:48px">Third parties</h2>
     <p>
+      Google Analytics on the website is described above. Its script loads from
+      <code>www.googletagmanager.com</code> and reports to Google Analytics servers.
+    </p>
+    <p>
       Typefaces on this website are served by Google Fonts, so loading a page contacts
       <code>fonts.googleapis.com</code> and <code>fonts.gstatic.com</code>, which receive your network
-      address as part of that request. The Canva app does not use Google Fonts. Beyond this, no third
-      party receives anything.
+      address as part of that request. The Canva app does not use Google Fonts or Google Analytics.
     </p>
     <p>
       Images are cached and delivered through Cloudflare, which handles requests on our behalf as our
-      infrastructure provider.
+      infrastructure provider. Beyond Google and Cloudflare, no third party receives anything.
     </p>
 
     <h2 class="display" style="margin-top:48px">Children</h2>
     <p>
-      The service is not directed at children, and because it collects no personal information, it
-      gathers nothing from them either.
+      The service is not directed at children. We do not knowingly collect personal information from
+      children, and we ask Google Analytics for aggregate figures only.
     </p>
 
     <h2 class="display" style="margin-top:48px">Changes and contact</h2>
@@ -90,7 +119,7 @@
     </p>
 
     <p style="margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--ink-3)">
-      Last updated 10 September 2026 · See also <a href="/terms/">the terms</a> and
+      Last updated 16 December 2026 · See also <a href="/terms/">the terms</a> and
       <a href="/about/">the licence covering the artwork</a>.
     </p>
   </section>
